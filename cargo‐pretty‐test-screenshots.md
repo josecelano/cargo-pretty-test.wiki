@@ -45,3 +45,7 @@ cargo run -- --workspace --no-fail-fast
 
 ![cargo pretty-test --workspace --test parsing](https://github.com/josecelano/cargo-pretty-test/assets/25300418/ff46b7fc-ec72-4647-a141-506987632572)
 
+# `cargo pretty-test --workspace works`
+
+![cargo pretty-test --workspace works](https://github.com/josecelano/cargo-pretty-test/assets/25300418/8ab0fe6d-ef44-4b13-8f76-880ca8b4dc32)
+
