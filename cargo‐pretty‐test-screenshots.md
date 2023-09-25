@@ -14,6 +14,7 @@ or if you don't install it (in dev):
 
 ```console
 git clone https://github.com/josecelano/cargo-pretty-test.git
+cargo build
 cargo run -- # with any argument that `cargo test` accepts
 
 # e.g. cargo test --workspace --no-fail-fast
